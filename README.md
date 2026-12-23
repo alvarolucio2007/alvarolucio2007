@@ -13,8 +13,14 @@ Graduando em Engenharia de Software e dev backend em formação, foco em **Go** 
 **Languages / Linguagens**  
 ![icons](https://skillicons.dev/icons?i=golang,python)
 
-**Infrastructure, Databases & Observability**  / **Infraestrutura, Bancos de Dados e Observabilidade**
+**Infrastructure, Databases & Observability**  
+*Infraestrutura, Bancos de Dados e Observabilidade*  
 ![icons](https://skillicons.dev/icons?i=docker,postgresql,mongo,redis,github,githubactions,grafana,prometheus)
+
+<sub>
+  <strong>EN:</strong> Past coursework &amp; projects: <strong>Python</strong> (Jupyter, Pandas, scripts) &amp; OOP/Java fundamentals · Upcoming: Web/Vue, Java backend, Cloud/DevOps.<br/>
+  <strong>PT:</strong> Histórico e base: <strong>Python</strong> (Jupyter, Pandas, scripts) e fundamentos de POO/Java · Na grade: Web/Vue, Back-end Java, Cloud/DevOps.
+</sub>
 
 ---
 
